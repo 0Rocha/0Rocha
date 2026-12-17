@@ -4,6 +4,10 @@
   <b>Full Stack Developer</b> · Itapema, SC, Brazil
 </p>
 
+<p align="center">
+  🇺🇸 English · <a href="https://github.com/0Rocha/0Rocha/blob/main/README.pt-BR.md">🇧🇷 Leia em português</a>
+</p>
+
 ---
 
 ## About me
