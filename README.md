@@ -28,14 +28,6 @@ I'm a Full Stack Developer in training with hands-on experience building web and
 - **Data & infrastructure:** PostgreSQL · Docker
 - **Tools:** Git · GitHub
 
-## Featured projects
-
-| Project | Description | Stack |
-| --- | --- | --- |
-| [Refúgio Dellarosa](https://github.com/0Rocha/dellarosa.preview) · [live](https://dellarosapreview.vercel.app) | Landing page for a vacation-rental business (chalets in Itapema, SC) | Next.js · TypeScript · Vercel |
-| [Checklist](https://github.com/0Rocha/Checklist) | Checklist app with categories, tasks and subtasks; runs in the browser and as a Windows desktop app | Next.js · TypeScript · Tailwind CSS · Electron |
-| [Cyber](https://github.com/0Rocha/Cyber) | Study tracker with Cybersecurity and Programming paths, unlockable modules, progress and XP | Next.js · TypeScript · Prisma · Tailwind CSS |
-| [Next.js + PostgreSQL starter](https://github.com/0Rocha/Dev_1) | Docker Compose template with an internal network and reverse proxy + Let's Encrypt | Next.js · PostgreSQL · Docker |
 
 ## Education
 
